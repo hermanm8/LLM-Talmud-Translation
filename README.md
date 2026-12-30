@@ -1,6 +1,6 @@
 ## Overview
 
-This repository contains the notebooks, intermediate artifacts, and sample outputs used to evaluate LLM translations of **Tractate Sotah**, with an emphasis on detecting potential **“smoothing”** of harsh or morally challenging content.
+This repository contains the notebooks, intermediate artifacts, and sample outputs used to evaluate LLM translations of **Tractate Sotah**.
 
 ---
 
